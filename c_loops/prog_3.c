@@ -1,0 +1,16 @@
+// skip number 3 using continue
+#include<stdio.h>
+int main()
+{
+    int i;
+    for( i = 1 ; i <= 5; i++)
+    {
+        if(i == 3)
+        {
+            continue;
+        }
+        printf("%d\n", i);
+    }
+    printf("thank you.\n");
+    return 0;
+}
